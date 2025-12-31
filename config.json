@@ -1,0 +1,15 @@
+{
+  "coingecko": {
+    "base_url": "https://api.coingecko.com/api/v3",
+    "coins": ["bitcoin", "ethereum"],
+    "vs_currency": "usd",
+    "days": 1
+  },
+  "telegram": {
+    "bot_token": "8580030946:AAE7j2qYy9M9Cj4eFajz-9o54016W1yhLAw",
+    "chat_id": "6255456735"
+  },
+  "prediction": {
+    "confidence_threshold": 0.7
+  }
+}

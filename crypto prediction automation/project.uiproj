@@ -1,0 +1,6 @@
+{
+  "Name": "crypto prediction automation",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
